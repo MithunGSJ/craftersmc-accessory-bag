@@ -161,11 +161,19 @@ export function evaluatePlayerAccessories(
     }
 
     // Effective MP calculation
+    const familyMembers = ACCESSORIES_BY_FAMILY[def.familyId] || [];
+    const hasNonDegradedOwned = familyMembers.some(
+      m => !m.isDegradedVariant && itemsByDefId.has(m.id.toUpperCase())
+    );
     const rarity = ownedItem ? ownedItem.rarity : def.baseRarity;
     const baseMp = THEME_CONFIG.rarityMap[rarity]?.magicalPower || 0;
     // Only the highest owned tier in a family contributes active MP, and only ONE item per family can grant MP
     let effectiveMagicalPower = 0;
-    if (isOwned && (def.tier === familyMaxTier || def.isDegradedVariant)) {
+    if (
+      isOwned &&
+      (def.tier === familyMaxTier || def.isDegradedVariant) &&
+      !(def.isDegradedVariant && hasNonDegradedOwned)
+    ) {
       if (!awardedFamilyMp.has(def.familyId)) {
         effectiveMagicalPower = baseMp;
         awardedFamilyMp.add(def.familyId);
@@ -174,7 +182,6 @@ export function evaluatePlayerAccessories(
 
     // Upgrade recommendation: only recommend upgrade for the highest tier the player actually OWNS
     let upgradeRecommendation: EvaluatedAccessory['upgradeRecommendation'];
-    const familyMembers = ACCESSORIES_BY_FAMILY[def.familyId] || [];
     const nextMember = familyMembers.find(m => m.tier === def.tier + 1);
 
     if (nextMember && status === 'OWNED' && def.tier === familyMaxTier) {

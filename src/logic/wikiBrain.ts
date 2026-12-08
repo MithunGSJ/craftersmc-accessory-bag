@@ -44,6 +44,7 @@ export function evaluateObtainability(item: {
   if (
     combined.includes('unobtainable') ||
     combined.includes('awarded to [player]') ||
+    combined.includes('awarded to player') ||
     combined.includes('reporting a bug that could break the game') ||
     combined.includes('presenting a creative idea that has been added')
   ) {

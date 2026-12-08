@@ -20,24 +20,221 @@ const WIKI_API_URL = 'https://craftersmc.wiki.gg/api.php?action=parse&page=Acces
 const WIKI_BASE_IMAGE_URL = 'https://craftersmc.wiki.gg/images';
 const ICONS_DIR = path.resolve(process.cwd(), 'public/icons/accessories');
 
+function decodeHtmlEntities(text: string): string {
+  return text.replace(
+    /&(?:#x([0-9a-f]+)|#(\d+)|(nbsp|amp|quot|apos|lt|gt));/gi,
+    (match, hex: string | undefined, dec: string | undefined, named: string | undefined) => {
+      if (hex) return String.fromCodePoint(parseInt(hex, 16));
+      if (dec) return String.fromCodePoint(parseInt(dec, 10));
+      switch (named?.toLowerCase()) {
+        case 'nbsp':
+          return ' ';
+        case 'amp':
+          return '&';
+        case 'quot':
+          return '"';
+        case 'apos':
+          return "'";
+        case 'lt':
+          return '<';
+        case 'gt':
+          return '>';
+        default:
+          return match;
+      }
+    }
+  );
+}
+
 function stripHtml(html: string): string {
-  return html
-    .replace(/<br\s*\/?>/gi, ' ')
-    .replace(/<[^>]+>/g, '')
-    .replace(/&nbsp;/g, ' ')
-    .replace(/&amp;/g, '&')
+  return decodeHtmlEntities(
+    html
+      .replace(/<br\s*\/?>/gi, ' ')
+      .replace(/<[^>]+>/g, '')
+  )
     .replace(/\s+/g, ' ')
     .trim();
 }
 
+function cleanMinetipDescription(rawMinetip: string): string {
+  return decodeHtmlEntities(rawMinetip)
+    .replace(/\{icon:[^}]*\}/gi, '')
+    .replace(/&[0-9a-fklmnorjsu]/gi, '')
+    .replace(/\/+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .replace(/\s*(?:Source Collection:\s*[^.!?]+|Counter:\s*\d+)\s*$/i, '')
+    .trim();
+}
+
 function parseRarity(tdHtml: string): string {
-  const match = tdHtml.match(/Icon_([A-Za-z]+)\.png|Icon\s+([A-Za-z]+)\.png/i);
+  const match = tdHtml.match(/Icon[_\s]+([A-Za-z_\s]+)\.png/i);
   if (match) {
-    const raw = (match[1] || match[2]).toUpperCase();
-    if (raw === 'VERY_SPECIAL' || raw === 'VERY SPECIAL') return 'VERY_SPECIAL';
+    const raw = match[1].trim().toUpperCase().replace(/\s+/g, '_');
+    if (raw === 'VERY_SPECIAL') return 'VERY_SPECIAL';
     return raw;
   }
   return 'COMMON';
+}
+
+function extractBalancedTagBlocks(html: string, tagName: string): string[] {
+  const tagPattern = new RegExp(`<(\\/?)${tagName}(?=[\\s>/])[^>]*>`, 'gi');
+  const blocks: string[] = [];
+  let depth = 0;
+  let blockStart = -1;
+  let match: RegExpExecArray | null;
+
+  while ((match = tagPattern.exec(html)) !== null) {
+    const isClosing = match[1] === '/';
+    if (!isClosing) {
+      if (depth === 0) {
+        blockStart = match.index;
+      }
+      depth++;
+    } else if (depth > 0) {
+      depth--;
+      if (depth === 0 && blockStart !== -1) {
+        blocks.push(html.slice(blockStart, match.index + match[0].length));
+        blockStart = -1;
+      }
+    }
+  }
+
+  return blocks;
+}
+
+function selectAccessoriesTable(html: string): string {
+  const tables = extractBalancedTagBlocks(html, 'table');
+  if (tables.length === 0) return html;
+
+  const preferred = tables.find(
+    table => /<th\b[^>]*>[\s\S]*?Accessory[\s\S]*?<\/th>/i.test(table) && /<th\b[^>]*>[\s\S]*?Rarity[\s\S]*?<\/th>/i.test(table)
+  );
+  if (preferred) return preferred;
+
+  return tables.reduce((largest, current) => (current.length > largest.length ? current : largest), tables[0]);
+}
+
+function reconstructLogicalRows(tableHtml: string): {
+  isSlotLayout: boolean | undefined;
+  rows: string[][];
+} {
+  const outerRows = extractBalancedTagBlocks(tableHtml, 'tr');
+  const activeRowspans = new Map<number, { remaining: number; html: string }>();
+  const logicalRows: string[][] = [];
+  let isSlotLayout: boolean | undefined;
+
+  for (const rowHtml of outerRows) {
+    if (/<th\b/i.test(rowHtml)) {
+      if (isSlotLayout === undefined && /<th\b[^>]*>\s*Slot\s*<\/th>/i.test(rowHtml)) {
+        isSlotLayout = true;
+      }
+      continue;
+    }
+
+    const rawCells = extractBalancedTagBlocks(rowHtml, 'td');
+    if (rawCells.length === 0) continue;
+
+    const totalCols = Math.max(4, rawCells.length + activeRowspans.size);
+    const cols: string[] = [];
+    let rawIdx = 0;
+
+    for (let colIdx = 0; colIdx < totalCols; colIdx++) {
+      const span = activeRowspans.get(colIdx);
+      if (span && span.remaining > 0) {
+        cols.push(span.html);
+        if (span.remaining > 1) {
+          activeRowspans.set(colIdx, { remaining: span.remaining - 1, html: span.html });
+        } else {
+          activeRowspans.delete(colIdx);
+        }
+      } else {
+        const cell = rawCells[rawIdx] ?? '';
+        rawIdx++;
+        cols.push(cell);
+
+        const rowspanMatch = cell.match(/^<td\b[^>]*\browspan\s*=\s*["']?(\d+)/i);
+        const rowspanCount = rowspanMatch ? parseInt(rowspanMatch[1], 10) : 1;
+        if (rowspanCount > 1) {
+          activeRowspans.set(colIdx, { remaining: rowspanCount - 1, html: cell });
+        }
+      }
+    }
+
+    logicalRows.push(cols);
+  }
+
+  return { isSlotLayout, rows: logicalRows };
+}
+
+export function parseWikiAccessoriesHtml(html: string): ScrapedAccessory[] {
+  const tableHtml = selectAccessoriesTable(html);
+  const { isSlotLayout, rows } = reconstructLogicalRows(tableHtml);
+  const accessories: ScrapedAccessory[] = [];
+
+  for (const cells of rows) {
+    if (cells.length < 4) continue;
+    const [cell0, cell1, cell2, cell3] = cells;
+
+    const rowUsesSlotLayout =
+      isSlotLayout ??
+      (/class="invslot"|<table\b/i.test(cell0) || (!/class="mcfont"|title="/i.test(cell0) && /class="mcfont"|title="/i.test(cell1)));
+
+    const nameCell = rowUsesSlotLayout ? cell1 : cell0;
+    const rarityCell = rowUsesSlotLayout ? cell2 : cell1;
+    const sourceCell = cell3;
+
+    const altImgMatch = nameCell.match(/<img[^>]+alt="([^"]+\.png)"/i);
+    const srcImgMatch = altImgMatch ? null : nameCell.match(/src="\/images\/(?:thumb\/)?([^/"]+\.png)/i);
+    let rawImageFileName: string | undefined;
+    if (altImgMatch) {
+      rawImageFileName = decodeHtmlEntities(altImgMatch[1]);
+    } else if (srcImgMatch) {
+      try {
+        rawImageFileName = decodeURIComponent(srcImgMatch[1]);
+      } catch {
+        rawImageFileName = srcImgMatch[1];
+      }
+    }
+    const imageFileName = rawImageFileName ? rawImageFileName.replace(/\s+/g, '_') : undefined;
+
+    const nameMatch =
+      nameCell.match(/class="mcfont">([^<]+)<\/span>/i) ||
+      nameCell.match(/title="([^"]+)"/i);
+    if (!nameMatch) continue;
+
+    const name = decodeHtmlEntities(nameMatch[1].trim());
+    const cleanForId = name.replace(/['’]/g, '').trim();
+    const id = cleanForId.toUpperCase().replace(/[^A-Z0-9]/g, '_').replace(/_+/g, '_').replace(/^_|_$/g, '');
+    if (!id) continue;
+
+    const rarity = parseRarity(rarityCell);
+
+    let description = '';
+    if (rowUsesSlotLayout) {
+      const minetipMatch = cell0.match(/data-minetip-text="([^"]*)"/i);
+      description = minetipMatch ? cleanMinetipDescription(minetipMatch[1]) : '';
+    } else {
+      description = stripHtml(cell2);
+    }
+
+    const source = stripHtml(sourceCell);
+    const spriteUrl = imageFileName ? `${WIKI_BASE_IMAGE_URL}/${imageFileName}` : undefined;
+    const obtainability = evaluateObtainability({ name, source, description });
+
+    accessories.push({
+      id,
+      name,
+      rarity,
+      description,
+      source,
+      imageFileName,
+      spriteUrl,
+      isObtainable: obtainability.isObtainable,
+      statusFlag: obtainability.status
+    });
+  }
+
+  return accessories;
 }
 
 async function fetchWithRetry(url: string, init?: RequestInit, retries = 4): Promise<Response> {
@@ -74,70 +271,18 @@ export async function scrapeWikiAccessories(): Promise<ScrapedAccessory[]> {
     throw new Error(`Failed to fetch wiki page: HTTP ${res.status}`);
   }
 
-  const data = await res.json();
-  const html: string = data.parse?.text?.['*'] || '';
-  const rows = html.match(/<tr[\s\S]*?<\/tr>/gi) || [];
+  const data = (await res.json()) as {
+    error?: { code?: string; info?: string };
+    parse?: { text?: Record<string, string> };
+  };
+  if (data.error) {
+    throw new Error(`MediaWiki API error: ${data.error.code || 'unknown'} ${data.error.info || ''}`.trim());
+  }
 
-  const accessories: ScrapedAccessory[] = [];
-
-  for (const row of rows) {
-    // Skip table header rows
-    if (row.includes('<th')) continue;
-
-    const cells = row.match(/<td[\s\S]*?<\/td>/gi) || [];
-    if (cells.length < 4) continue;
-    const cell0 = cells[0];
-    const cell1 = cells[1];
-    const cell2 = cells[2];
-    const cell3 = cells[3];
-    if (!cell0 || !cell1 || !cell2 || !cell3) continue;
-
-    // Cell 0: Icon + Name
-    const imgMatch = cell0.match(/<img\s+alt="([^"]+\.png)"/i);
-    const imageFileName = imgMatch
-      ? imgMatch[1]
-          .replace(/&#39;/g, "'")
-          .replace(/&amp;/g, '&')
-          .replace(/\s+/g, '_')
-      : undefined;
-
-    const nameMatch =
-      cell0.match(/class="mcfont">([^<]+)<\/span>/i) ||
-      cell0.match(/title="([^"]+)"/i);
-    if (!nameMatch) continue;
-
-    const rawName = nameMatch[1].trim();
-    const name = rawName
-      .replace(/&#39;/g, "'")
-      .replace(/&amp;/g, '&')
-      .replace(/&quot;/g, '"')
-      .replace(/&apos;/g, "'");
-    const cleanForId = name.replace(/['’]/g, '').trim();
-    const id = cleanForId.toUpperCase().replace(/[^A-Z0-9]/g, '_').replace(/_+/g, '_').replace(/^_|_$/g, '');
-
-    // Cell 1: Rarity
-    const rarity = parseRarity(cell1);
-
-    // Cell 2: Description
-    const description = stripHtml(cell2);
-
-    // Cell 3: Source / Obtaining
-    const source = stripHtml(cell3);
-
-    const spriteUrl = imageFileName ? `${WIKI_BASE_IMAGE_URL}/${imageFileName}` : undefined;
-    const obtainability = evaluateObtainability({ name, source, description });
-
-    accessories.push({
-      id,
-      name,
-      rarity,
-      description,
-      source,
-      imageFileName,
-      spriteUrl,
-      isObtainable: obtainability.isObtainable,
-      statusFlag: obtainability.status
-    });
+  const html = data.parse?.text?.['*'] || '';
+  const accessories = parseWikiAccessoriesHtml(html);
+  if (accessories.length === 0) {
+    throw new Error('Parsed 0 accessories from CraftersMC Wiki HTML; page layout or response may have changed.');
   }
 
   return accessories;
@@ -168,6 +313,7 @@ export async function runWikiSync(): Promise<{
   let items: ScrapedAccessory[] = [];
   const wikiAccessoriesPath = path.resolve(process.cwd(), 'src/data/wikiAccessories.json');
 
+  let usedFallbackCache = false;
   try {
     items = await scrapeWikiAccessories();
     console.log(`✅ Parsed ${items.length} accessories from official Wiki table.`);
@@ -176,7 +322,12 @@ export async function runWikiSync(): Promise<{
       const errMsg = err instanceof Error ? err.message : String(err);
       console.warn(`⚠️ Warning: MediaWiki API request failed (${errMsg}). Preserving existing cached catalog.`);
       try {
-        items = JSON.parse(fs.readFileSync(wikiAccessoriesPath, 'utf8'));
+        const cached = JSON.parse(fs.readFileSync(wikiAccessoriesPath, 'utf8'));
+        if (!Array.isArray(cached) || cached.length === 0) {
+          throw err;
+        }
+        items = cached;
+        usedFallbackCache = true;
         console.log(`📦 Loaded ${items.length} accessories from existing cache.`);
       } catch {
         throw err;
@@ -212,10 +363,12 @@ export async function runWikiSync(): Promise<{
     }
   }
 
-  // Save parsed accessories to wikiAccessories.json with atomic write
-  const tempAccPath = `${wikiAccessoriesPath}.tmp.${Date.now()}`;
-  fs.writeFileSync(tempAccPath, JSON.stringify(items, null, 2));
-  fs.renameSync(tempAccPath, wikiAccessoriesPath);
+  // Save parsed accessories to wikiAccessories.json with atomic write only when freshly scraped and non-empty
+  if (!usedFallbackCache && items.length > 0) {
+    const tempAccPath = `${wikiAccessoriesPath}.tmp.${Date.now()}`;
+    fs.writeFileSync(tempAccPath, JSON.stringify(items, null, 2));
+    fs.renameSync(tempAccPath, wikiAccessoriesPath);
+  }
 
   // Scrape crafting recipes from wiki pages
   const wikiRecipesPath = path.resolve(process.cwd(), 'src/data/wikiRecipes.json');

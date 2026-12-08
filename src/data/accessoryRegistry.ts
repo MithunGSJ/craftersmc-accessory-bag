@@ -9,13 +9,43 @@ import { ItemRarity } from '../config/themeConfig.ts';
 import wikiAccessoriesData from './wikiAccessories.json';
 import { isObtainableAccessory, inferStageFromWiki } from '../logic/wikiBrain.ts';
 
+const PIGGY_DEGRADED_VARIANTS: readonly AccessoryDefinition[] = [
+  {
+    id: 'CRACKED_PIGGY_BANK',
+    name: 'Cracked Piggy Bank',
+    baseRarity: 'UNCOMMON',
+    category: 'Misc',
+    familyId: 'piggy_bank',
+    tier: 1,
+    description: 'Saves 75% of your coins on death. Works only when in player inventory. Triggers when losing 20,000+ coins',
+    source: 'Damaged state of Piggy Bank',
+    iconEmoji: '🐷',
+    loreLines: ['Saves 75% of your coins on death. Works only when in player inventory.'],
+    isDegradedVariant: true
+  },
+  {
+    id: 'BROKEN_PIGGY_BANK',
+    name: 'Broken Piggy Bank',
+    baseRarity: 'UNCOMMON',
+    category: 'Misc',
+    familyId: 'piggy_bank',
+    tier: 1,
+    description: 'Shattered and out of function!',
+    source: 'Damaged state of Piggy Bank',
+    iconEmoji: '🐷',
+    loreLines: ['Shattered and out of function!'],
+    isDegradedVariant: true
+  }
+];
+
 const BASE_ACCESSORIES: readonly AccessoryDefinition[] = [
   ...COMBAT_ACCESSORIES,
   ...SLAYER_ACCESSORIES,
   ...GATHERING_ACCESSORIES,
   ...EVENT_ACCESSORIES,
   ...AUTOMATION_ACCESSORIES,
-  ...SPECIAL_ACCESSORIES
+  ...SPECIAL_ACCESSORIES,
+  ...PIGGY_DEGRADED_VARIANTS
 ];
 
 const existingIds = new Set(BASE_ACCESSORIES.map(a => a.id.toUpperCase()));
