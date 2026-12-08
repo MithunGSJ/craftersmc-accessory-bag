@@ -591,5 +591,39 @@
         "count": 64
       }
     ]
+  },
+  "BAT_PERSON_RING": {
+    "targetId": "BAT_PERSON_RING",
+    "targetName": "Bat Person Ring",
+    "upgradesFrom": "BAT_PERSON_TALISMAN",
+    "ingredients": [
+      {
+        "itemId": "spooky_fragment",
+        "name": "Spooky Fragment",
+        "count": 4
+      },
+      {
+        "itemId": "ectoplasm",
+        "name": "Ectoplasm",
+        "count": 32
+      }
+    ]
+  },
+  "BAT_PERSON_ARTIFACT": {
+    "targetId": "BAT_PERSON_ARTIFACT",
+    "targetName": "Bat Person Artifact",
+    "upgradesFrom": "BAT_PERSON_RING",
+    "ingredients": [
+      {
+        "itemId": "spooky_fragment",
+        "name": "Spooky Fragment",
+        "count": 16
+      },
+      {
+        "itemId": "ectoplasm",
+        "name": "Ectoplasm",
+        "count": 128
+      }
+    ]
   }
 }
