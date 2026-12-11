@@ -1,51 +1,51 @@
 {
   "bazaar": {
     "feather": {
-      "avgPrice": 39,
-      "weeklyAveragePrice": 39.23414285714285,
-      "buyVolume": 22768,
-      "sellVolume": 1124
+      "avgPrice": 37,
+      "weeklyAveragePrice": 37.17,
+      "buyVolume": 20153,
+      "sellVolume": 2280
     },
     "enchanted_feather": {
-      "avgPrice": 387,
-      "weeklyAveragePrice": 387.2768524590191,
-      "buyVolume": 33702,
-      "sellVolume": 10219
+      "avgPrice": 388,
+      "weeklyAveragePrice": 387.9675625000027,
+      "buyVolume": 33265,
+      "sellVolume": 10059
     },
     "sugar_cane": {
-      "avgPrice": 70,
-      "weeklyAveragePrice": 69.8947391304348,
-      "buyVolume": 94310,
-      "sellVolume": 19208
+      "avgPrice": 69,
+      "weeklyAveragePrice": 68.91234146341465,
+      "buyVolume": 93867,
+      "sellVolume": 18206
     },
     "enchanted_sugar": {
-      "avgPrice": 608,
-      "weeklyAveragePrice": 607.9986534653468,
-      "buyVolume": 15367,
-      "sellVolume": 3891
+      "avgPrice": 603,
+      "weeklyAveragePrice": 602.9829333333336,
+      "buyVolume": 15180,
+      "sellVolume": 3234
     },
     "enchanted_sugar_cane": {
-      "avgPrice": 65643,
-      "weeklyAveragePrice": 65643.06874285713,
-      "buyVolume": 537,
-      "sellVolume": 940
+      "avgPrice": 64649,
+      "weeklyAveragePrice": 64648.81638709676,
+      "buyVolume": 434,
+      "sellVolume": 984
     },
     "bamboo": {
-      "avgPrice": 41,
-      "weeklyAveragePrice": 41.25025641025632,
-      "buyVolume": 163986,
-      "sellVolume": 25963
+      "avgPrice": 2,
+      "weeklyAveragePrice": 1.7740540540540544,
+      "buyVolume": 162471,
+      "sellVolume": 23601
     },
     "enchanted_bamboo": {
-      "avgPrice": 237,
-      "weeklyAveragePrice": 236.77347368421033,
-      "buyVolume": 26451,
-      "sellVolume": 17244
+      "avgPrice": 238,
+      "weeklyAveragePrice": 238.1129462365589,
+      "buyVolume": 25889,
+      "sellVolume": 16813
     },
     "wheat": {
       "avgPrice": 0,
-      "weeklyAveragePrice": 0.3767676767676768,
-      "buyVolume": 42236,
+      "weeklyAveragePrice": 0.4192660550458716,
+      "buyVolume": 39897,
       "sellVolume": 0
     },
     "enchanted_bread": {
@@ -58,9 +58,9 @@
     },
     "enchanted_pumpkin": {
       "avgPrice": 1572,
-      "weeklyAveragePrice": 1571.8904186046514,
-      "buyVolume": 62651,
-      "sellVolume": 5190
+      "weeklyAveragePrice": 1571.8978028169015,
+      "buyVolume": 63550,
+      "sellVolume": 5720
     },
     "potato": {
       "avgPrice": 9.07,
@@ -71,54 +71,54 @@
       "weeklyAveragePrice": 296.65356249999985
     },
     "cropie": {
-      "avgPrice": 37025,
-      "weeklyAveragePrice": 37024.599149606285,
-      "buyVolume": 1929,
-      "sellVolume": 474
+      "avgPrice": 35787,
+      "weeklyAveragePrice": 35787.37720754714,
+      "buyVolume": 2173,
+      "sellVolume": 426
     },
     "squash": {
-      "avgPrice": 87107,
-      "weeklyAveragePrice": 87107.47443137258,
-      "buyVolume": 52624,
-      "sellVolume": 315
+      "avgPrice": 88218,
+      "weeklyAveragePrice": 88218.3344166667,
+      "buyVolume": 52752,
+      "sellVolume": 222
     },
     "fermento": {
-      "avgPrice": 270065,
-      "weeklyAveragePrice": 270065.4241290325,
-      "buyVolume": 5385,
-      "sellVolume": 334
+      "avgPrice": 268668,
+      "weeklyAveragePrice": 268667.5216666669,
+      "buyVolume": 5378,
+      "sellVolume": 440
     },
     "oak_log": {
       "avgPrice": 4.18,
       "weeklyAveragePrice": 4.177500000000002
     },
     "enchanted_oak_log": {
-      "avgPrice": 438,
-      "weeklyAveragePrice": 437.6053617021277,
-      "buyVolume": 30379,
-      "sellVolume": 76618
+      "avgPrice": 428,
+      "weeklyAveragePrice": 427.79978494623674,
+      "buyVolume": 29244,
+      "sellVolume": 73449
     },
     "emerald": {
-      "avgPrice": 104,
-      "weeklyAveragePrice": 103.61450847457628,
-      "buyVolume": 94588,
-      "sellVolume": 63006
+      "avgPrice": 99,
+      "weeklyAveragePrice": 99.4068656716418,
+      "buyVolume": 93967,
+      "sellVolume": 62815
     },
     "enchanted_emerald": {
-      "avgPrice": 1295,
-      "weeklyAveragePrice": 1294.7462372881364,
-      "buyVolume": 11036,
-      "sellVolume": 3902
+      "avgPrice": 1292,
+      "weeklyAveragePrice": 1292.1032605042026,
+      "buyVolume": 9015,
+      "sellVolume": 4745
     },
     "enchanted_emerald_block": {
       "avgPrice": 152962.22,
       "weeklyAveragePrice": 152962.22235897428
     },
     "obsidian": {
-      "avgPrice": 47,
-      "weeklyAveragePrice": 46.77496551724138,
+      "avgPrice": 48,
+      "weeklyAveragePrice": 47.54340983606558,
       "buyVolume": 110272,
-      "sellVolume": 36377
+      "sellVolume": 36219
     },
     "enchanted_obsidian": {
       "avgPrice": 1627.17,
@@ -129,100 +129,100 @@
       "weeklyAveragePrice": 38.11
     },
     "enchanted_lapis_lazuli": {
-      "avgPrice": 472,
-      "weeklyAveragePrice": 472.4710379746836,
-      "buyVolume": 28893,
-      "sellVolume": 32022
+      "avgPrice": 463,
+      "weeklyAveragePrice": 463.23258227848106,
+      "buyVolume": 28151,
+      "sellVolume": 31810
     },
     "redstone": {
       "avgPrice": 2,
-      "weeklyAveragePrice": 2.4947368421052634,
-      "buyVolume": 71291,
+      "weeklyAveragePrice": 2.3781250000000003,
+      "buyVolume": 71253,
       "sellVolume": 0
     },
     "enchanted_redstone_block": {
-      "avgPrice": 27629,
-      "weeklyAveragePrice": 27628.572132701403,
-      "buyVolume": 7526,
-      "sellVolume": 8742
+      "avgPrice": 27468,
+      "weeklyAveragePrice": 27467.549942307673,
+      "buyVolume": 7275,
+      "sellVolume": 8797
     },
     "iron_ingot": {
       "avgPrice": 63.67,
       "weeklyAveragePrice": 63.67412345679013
     },
     "golden_tooth": {
-      "avgPrice": 238689,
-      "weeklyAveragePrice": 238688.73420920502,
-      "buyVolume": 1140,
-      "sellVolume": 185
+      "avgPrice": 238912,
+      "weeklyAveragePrice": 238911.78310526317,
+      "buyVolume": 1154,
+      "sellVolume": 334
     },
     "green_candy": {
-      "avgPrice": 2714,
-      "weeklyAveragePrice": 2713.9987064676616,
-      "buyVolume": 29232,
-      "sellVolume": 28726
+      "avgPrice": 2721,
+      "weeklyAveragePrice": 2721.2763762376235,
+      "buyVolume": 29157,
+      "sellVolume": 28722
     },
     "purple_candy": {
-      "avgPrice": 18131,
-      "weeklyAveragePrice": 18131.218453531605,
-      "buyVolume": 8825,
-      "sellVolume": 16758
+      "avgPrice": 18048,
+      "weeklyAveragePrice": 18048.26115481172,
+      "buyVolume": 4212,
+      "sellVolume": 20007
     },
     "enchanted_iron_ingot": {
-      "avgPrice": 1443,
-      "weeklyAveragePrice": 1443.4217791411047,
-      "buyVolume": 44914,
-      "sellVolume": 11220
+      "avgPrice": 1428,
+      "weeklyAveragePrice": 1428.3139297124605,
+      "buyVolume": 45410,
+      "sellVolume": 11825
     },
     "enchanted_magma_cream": {
-      "avgPrice": 574,
-      "weeklyAveragePrice": 574.1724507042253,
-      "buyVolume": 19457,
-      "sellVolume": 130055
+      "avgPrice": 595,
+      "weeklyAveragePrice": 595.0384923076923,
+      "buyVolume": 21648,
+      "sellVolume": 120839
     },
     "enchanted_blaze_rod": {
       "avgPrice": 1100,
       "weeklyAveragePrice": 1100
     },
     "enchanted_rotten_flesh": {
-      "avgPrice": 450,
-      "weeklyAveragePrice": 449.7717225950785,
-      "buyVolume": 21457,
-      "sellVolume": 86614
+      "avgPrice": 454,
+      "weeklyAveragePrice": 453.93737556561103,
+      "buyVolume": 30136,
+      "sellVolume": 81704
     },
     "revenant_viscera": {
-      "avgPrice": 98896,
-      "weeklyAveragePrice": 98896.15152857143,
-      "buyVolume": 1090,
-      "sellVolume": 707
+      "avgPrice": 98715,
+      "weeklyAveragePrice": 98714.83462948208,
+      "buyVolume": 1117,
+      "sellVolume": 711
     },
     "enchanted_bone": {
-      "avgPrice": 781,
-      "weeklyAveragePrice": 781.2115799999999,
-      "buyVolume": 15561,
-      "sellVolume": 18211
+      "avgPrice": 776,
+      "weeklyAveragePrice": 776.4905714285716,
+      "buyVolume": 14395,
+      "sellVolume": 16492
     },
     "enchanted_red_mushroom_block": {
       "avgPrice": 600,
       "weeklyAveragePrice": 600
     },
     "enchanted_iron_block": {
-      "avgPrice": 86452,
-      "weeklyAveragePrice": 86451.57326126118,
-      "buyVolume": 3360,
-      "sellVolume": 3643
+      "avgPrice": 86607,
+      "weeklyAveragePrice": 86607.05100884946,
+      "buyVolume": 3424,
+      "sellVolume": 3579
     },
     "enchanted_lapis_block": {
-      "avgPrice": 24935,
-      "weeklyAveragePrice": 24934.598712643663,
-      "buyVolume": 3165,
-      "sellVolume": 6630
+      "avgPrice": 24194,
+      "weeklyAveragePrice": 24194.0603043478,
+      "buyVolume": 3342,
+      "sellVolume": 6945
     },
     "envoy_horns": {
-      "avgPrice": 429,
-      "weeklyAveragePrice": 429.22933333333356,
-      "buyVolume": 14312,
-      "sellVolume": 3878
+      "avgPrice": 382,
+      "weeklyAveragePrice": 382.1476571428573,
+      "buyVolume": 14310,
+      "sellVolume": 3873
     },
     "envoys_horn": {
       "avgPrice": 566,
@@ -233,67 +233,67 @@
     "fire_fragment": {
       "avgPrice": 3258004,
       "weeklyAveragePrice": 3258003.8772000032,
-      "buyVolume": 60,
-      "sellVolume": 8
+      "buyVolume": 62,
+      "sellVolume": 9
     },
     "glacial_fang": {
-      "avgPrice": 1185198,
-      "weeklyAveragePrice": 1185198.2155999984,
-      "buyVolume": 5633,
-      "sellVolume": 46
+      "avgPrice": 1171617,
+      "weeklyAveragePrice": 1171617.4529523794,
+      "buyVolume": 5563,
+      "sellVolume": 48
     },
     "enchanted_packed_ice": {
-      "avgPrice": 46343,
-      "weeklyAveragePrice": 46342.92327741935,
-      "buyVolume": 2930,
-      "sellVolume": 8696
+      "avgPrice": 47393,
+      "weeklyAveragePrice": 47393.12016184971,
+      "buyVolume": 2909,
+      "sellVolume": 8618
     },
     "grizzly_bait": {
       "avgPrice": 2266667,
       "weeklyAveragePrice": 2266667
     },
     "scythe_blade": {
-      "avgPrice": 49999000,
-      "weeklyAveragePrice": 49999000
+      "avgPrice": 44999500,
+      "weeklyAveragePrice": 44999500
     },
     "enchanted_diamond": {
-      "avgPrice": 1251,
-      "weeklyAveragePrice": 1251.2498254545453,
-      "buyVolume": 91539,
-      "sellVolume": 21555
+      "avgPrice": 1249,
+      "weeklyAveragePrice": 1249.2426171875,
+      "buyVolume": 96463,
+      "sellVolume": 21156
     },
     "revenant_flesh": {
-      "avgPrice": 332,
-      "weeklyAveragePrice": 332.1280838183942,
-      "buyVolume": 284329,
-      "sellVolume": 131833
+      "avgPrice": 333,
+      "weeklyAveragePrice": 332.5619437340161,
+      "buyVolume": 243025,
+      "sellVolume": 134296
     },
     "wolf_tooth": {
-      "avgPrice": 1373,
-      "weeklyAveragePrice": 1372.8828832807565,
-      "buyVolume": 199981,
-      "sellVolume": 33683
+      "avgPrice": 1384,
+      "weeklyAveragePrice": 1383.5351558441555,
+      "buyVolume": 162654,
+      "sellVolume": 29850
     },
     "enchanted_leather": {
-      "avgPrice": 3219,
-      "weeklyAveragePrice": 3219.4150857142868,
+      "avgPrice": 3285,
+      "weeklyAveragePrice": 3284.7223333333345,
       "buyVolume": 3046,
-      "sellVolume": 17460
+      "sellVolume": 17332
     },
     "red_claw_egg": {
       "avgPrice": 19999000,
       "weeklyAveragePrice": 19999000
     },
     "weak_wolf_catalyst": {
-      "avgPrice": 143,
-      "weeklyAveragePrice": 142.7815813953488,
-      "buyVolume": 12705,
-      "sellVolume": 625
+      "avgPrice": 153,
+      "weeklyAveragePrice": 152.8001951219512,
+      "buyVolume": 12704,
+      "sellVolume": 624
     },
     "condensed_fermento": {
       "avgPrice": 3119999,
       "weeklyAveragePrice": 3119999.323999999,
-      "buyVolume": 76,
+      "buyVolume": 84,
       "sellVolume": 52
     },
     "fused_remnants": {
@@ -303,21 +303,21 @@
       "sellVolume": 0
     },
     "mite_gel": {
-      "avgPrice": 1901,
-      "weeklyAveragePrice": 1900.9007714285644,
-      "buyVolume": 16103,
-      "sellVolume": 1376
+      "avgPrice": 1900,
+      "weeklyAveragePrice": 1900.0746984126915,
+      "buyVolume": 16246,
+      "sellVolume": 960
     },
     "absolute_ender_pearl": {
-      "avgPrice": 10416,
-      "weeklyAveragePrice": 10415.88212244898,
-      "buyVolume": 6650,
-      "sellVolume": 8021
+      "avgPrice": 10305,
+      "weeklyAveragePrice": 10305.093617977529,
+      "buyVolume": 6297,
+      "sellVolume": 7990
     },
     "tessellated_ender_pearl": {
       "avgPrice": 1716399,
       "weeklyAveragePrice": 1716399.4924999995,
-      "buyVolume": 282,
+      "buyVolume": 281,
       "sellVolume": 11
     },
     "oak_leaves": {
@@ -327,22 +327,22 @@
       "sellVolume": 0
     },
     "enchanted_blaze_powder": {
-      "avgPrice": 1673,
-      "weeklyAveragePrice": 1673.1375783783724,
-      "buyVolume": 52119,
-      "sellVolume": 8471
+      "avgPrice": 1659,
+      "weeklyAveragePrice": 1659.2313548387035,
+      "buyVolume": 49269,
+      "sellVolume": 9039
     },
     "enchanted_red_mushroom": {
-      "avgPrice": 3215,
-      "weeklyAveragePrice": 3214.920882758621,
-      "buyVolume": 7305,
-      "sellVolume": 613
+      "avgPrice": 3246,
+      "weeklyAveragePrice": 3245.841205479452,
+      "buyVolume": 7340,
+      "sellVolume": 308
     },
     "enchanted_brown_mushroom": {
-      "avgPrice": 4664,
-      "weeklyAveragePrice": 4664.333228070173,
-      "buyVolume": 12299,
-      "sellVolume": 2432
+      "avgPrice": 4755,
+      "weeklyAveragePrice": 4755.405672131145,
+      "buyVolume": 12294,
+      "sellVolume": 1883
     },
     "poisonous_potato": {
       "avgPrice": 50,
@@ -357,10 +357,10 @@
       "sellVolume": 0
     },
     "gold_ingot": {
-      "avgPrice": 26,
-      "weeklyAveragePrice": 26.10331680440771,
-      "buyVolume": 172338,
-      "sellVolume": 57618
+      "avgPrice": 25,
+      "weeklyAveragePrice": 25.09485714285714,
+      "buyVolume": 170066,
+      "sellVolume": 53186
     },
     "chest": {
       "avgPrice": 20,
@@ -369,40 +369,40 @@
       "sellVolume": 0
     },
     "enchanted_raw_porkchop": {
-      "avgPrice": 2596,
-      "weeklyAveragePrice": 2596.4932208258533,
-      "buyVolume": 20100,
-      "sellVolume": 37569
+      "avgPrice": 2555,
+      "weeklyAveragePrice": 2554.6817162872157,
+      "buyVolume": 21780,
+      "sellVolume": 38197
     },
     "golden_feather": {
-      "avgPrice": 5548004,
-      "weeklyAveragePrice": 5548003.917599993,
-      "buyVolume": 28,
-      "sellVolume": 12
+      "avgPrice": 5834448,
+      "weeklyAveragePrice": 5834447.754222216,
+      "buyVolume": 31,
+      "sellVolume": 11
     },
     "super_compactor_3000": {
-      "avgPrice": 388744,
-      "weeklyAveragePrice": 388743.63096028945,
-      "buyVolume": 178,
-      "sellVolume": 421
+      "avgPrice": 389063,
+      "weeklyAveragePrice": 389062.5847938938,
+      "buyVolume": 118,
+      "sellVolume": 397
     },
     "enchanted_lava_bucket": {
-      "avgPrice": 137504,
-      "weeklyAveragePrice": 137503.81884152998,
-      "buyVolume": 115916,
-      "sellVolume": 238
+      "avgPrice": 138395,
+      "weeklyAveragePrice": 138394.905039548,
+      "buyVolume": 115904,
+      "sellVolume": 280
     },
     "spooky_fragment": {
       "avgPrice": 76976,
       "weeklyAveragePrice": 76976.11567741932,
       "buyVolume": 64,
-      "sellVolume": 250
+      "sellVolume": 276
     },
     "ectoplasm": {
-      "avgPrice": 125786,
-      "weeklyAveragePrice": 125785.94021238938,
-      "buyVolume": 771,
-      "sellVolume": 129
+      "avgPrice": 124605,
+      "weeklyAveragePrice": 124605.11660952381,
+      "buyVolume": 678,
+      "sellVolume": 193
     },
     "remnant_of_the_eye": {
       "avgPrice": 200000,
@@ -413,9 +413,9 @@
   },
   "auctions": {
     "PET_AUGMENT_FORAGING_EXP_BOOST_50": {
-      "minPrice": 1500000,
-      "avgPrice": 2380000,
-      "maxPrice": 3200000,
+      "minPrice": 1000000,
+      "avgPrice": 1940000,
+      "maxPrice": 2499999,
       "count": 5,
       "totalCount": 5,
       "hasBin": true
@@ -429,35 +429,35 @@
       "hasBin": true
     },
     "REVENANT_BOOTS": {
-      "minPrice": 499000,
-      "avgPrice": 1885750,
-      "maxPrice": 4000000,
-      "count": 4,
-      "totalCount": 4,
+      "minPrice": 545000,
+      "avgPrice": 1522000,
+      "maxPrice": 2499000,
+      "count": 2,
+      "totalCount": 2,
       "hasBin": true
     },
     "ARMOR_OF_MAGMA_CHESTPLATE": {
-      "minPrice": 400000,
-      "avgPrice": 400000,
-      "maxPrice": 400000,
+      "minPrice": 150000,
+      "avgPrice": 150000,
+      "maxPrice": 150000,
       "count": 1,
-      "totalCount": 1,
+      "totalCount": 2,
       "hasBin": true
     },
     "ARMOR_OF_MAGMA_HELMET": {
-      "minPrice": 159000,
-      "avgPrice": 159000,
-      "maxPrice": 159000,
+      "minPrice": 120000,
+      "avgPrice": 120000,
+      "maxPrice": 120000,
       "count": 1,
-      "totalCount": 1,
+      "totalCount": 2,
       "hasBin": true
     },
     "JUNGLE_AXE": {
-      "minPrice": 30000,
-      "avgPrice": 30000,
-      "maxPrice": 30000,
-      "count": 1,
-      "totalCount": 3,
+      "minPrice": 99999,
+      "avgPrice": 100000,
+      "maxPrice": 100000,
+      "count": 2,
+      "totalCount": 2,
       "hasBin": true
     },
     "SPEEDSTER_LEGGINGS": {
@@ -485,16 +485,16 @@
       "hasBin": true
     },
     "MELON_DICER": {
-      "minPrice": 1400000,
-      "avgPrice": 1400000,
-      "maxPrice": 1400000,
-      "count": 3,
-      "totalCount": 3,
+      "minPrice": 4500000,
+      "avgPrice": 4500000,
+      "maxPrice": 4500000,
+      "count": 2,
+      "totalCount": 2,
       "hasBin": true
     },
     "FEATHER_ARTIFACT": {
       "minPrice": 248000,
-      "avgPrice": 284500,
+      "avgPrice": 299333,
       "maxPrice": 399000,
       "count": 6,
       "totalCount": 6,
@@ -517,11 +517,11 @@
       "hasBin": true
     },
     "FIRE_EXTINGUISHER": {
-      "minPrice": 100000,
-      "avgPrice": 122500,
-      "maxPrice": 135000,
-      "count": 16,
-      "totalCount": 16,
+      "minPrice": 110000,
+      "avgPrice": 116667,
+      "maxPrice": 120000,
+      "count": 9,
+      "totalCount": 10,
       "hasBin": true
     },
     "REVENANT_FALCHION": {
@@ -557,11 +557,11 @@
       "hasBin": true
     },
     "ZOMBIE_HEART": {
-      "minPrice": 300000,
-      "avgPrice": 300000,
-      "maxPrice": 300000,
-      "count": 6,
-      "totalCount": 6,
+      "minPrice": 165000,
+      "avgPrice": 165000,
+      "maxPrice": 165000,
+      "count": 4,
+      "totalCount": 4,
       "hasBin": true
     },
     "CROPIE_HELMET": {
@@ -582,10 +582,10 @@
     },
     "TIGER_PET": {
       "minPrice": 999999,
-      "avgPrice": 4499997,
-      "maxPrice": 6000000,
-      "count": 14,
-      "totalCount": 14,
+      "avgPrice": 4098622,
+      "maxPrice": 5999999,
+      "count": 15,
+      "totalCount": 15,
       "hasBin": true
     },
     "HARDENED_DIAMOND_CHESTPLATE": {
@@ -605,83 +605,83 @@
       "hasBin": true
     },
     "ZOMBIE_PET": {
-      "minPrice": 100000,
-      "avgPrice": 121111,
+      "minPrice": 97000,
+      "avgPrice": 117900,
       "maxPrice": 250000,
-      "count": 17,
-      "totalCount": 17,
+      "count": 19,
+      "totalCount": 19,
       "hasBin": true
     },
     "INFINIDIRT_WAND": {
-      "minPrice": 60000,
-      "avgPrice": 61000,
+      "minPrice": 61000,
+      "avgPrice": 61333,
       "maxPrice": 62000,
-      "count": 5,
-      "totalCount": 6,
+      "count": 3,
+      "totalCount": 4,
       "hasBin": true
     },
     "BAT_PERSON_TALISMAN": {
-      "minPrice": 1400000,
-      "avgPrice": 1633333,
+      "minPrice": 999000,
+      "avgPrice": 1479600,
+      "maxPrice": 2000000,
+      "count": 5,
+      "totalCount": 5,
+      "hasBin": true
+    },
+    "GOLEM_SWORD": {
+      "minPrice": 169000,
+      "avgPrice": 202000,
+      "maxPrice": 249000,
+      "count": 6,
+      "totalCount": 6,
+      "hasBin": true
+    },
+    "OCELOT_PET": {
+      "minPrice": 400000,
+      "avgPrice": 400000,
+      "maxPrice": 400000,
+      "count": 5,
+      "totalCount": 5,
+      "hasBin": true
+    },
+    "ENDERMAN_PET": {
+      "minPrice": 35000,
+      "avgPrice": 37500,
+      "maxPrice": 39999,
+      "count": 2,
+      "totalCount": 14,
+      "hasBin": true
+    },
+    "SHINY_SHARD": {
+      "minPrice": 1898000,
+      "avgPrice": 1932667,
       "maxPrice": 2000000,
       "count": 3,
       "totalCount": 3,
       "hasBin": true
     },
-    "GOLEM_SWORD": {
-      "minPrice": 150000,
-      "avgPrice": 150000,
-      "maxPrice": 150000,
-      "count": 1,
-      "totalCount": 2,
-      "hasBin": true
-    },
-    "OCELOT_PET": {
-      "minPrice": 940000,
-      "avgPrice": 940000,
-      "maxPrice": 940000,
-      "count": 2,
-      "totalCount": 2,
-      "hasBin": true
-    },
-    "ENDERMAN_PET": {
-      "minPrice": 35000,
-      "avgPrice": 38333,
-      "maxPrice": 39999,
-      "count": 3,
-      "totalCount": 15,
-      "hasBin": true
-    },
-    "SHINY_SHARD": {
-      "minPrice": 1500000,
-      "avgPrice": 1500000,
-      "maxPrice": 1500000,
-      "count": 1,
-      "totalCount": 1,
-      "hasBin": true
-    },
     "BAT_PET": {
-      "minPrice": 2500000,
-      "avgPrice": 2665833,
+      "minPrice": 10000,
+      "avgPrice": 2250833,
       "maxPrice": 2699000,
       "count": 6,
       "totalCount": 6,
       "hasBin": true
     },
     "EXPERIENCE_ARTIFACT": {
-      "minPrice": 460000,
-      "avgPrice": 480000,
-      "maxPrice": 500000,
+      "minPrice": 450000,
+      "avgPrice": 455000,
+      "maxPrice": 460000,
       "count": 2,
       "totalCount": 2,
       "hasBin": true
     },
     "LEAPING_SWORD": {
-      "minPrice": 999000,
-      "avgPrice": 1149500,
+      "minPrice": 999999,
+      "avgPrice": 1207250,
       "maxPrice": 1599000,
       "count": 4,
-      "totalCount": 5,
+      "totalCount": 6,
       "hasBin": true
     },
     "BUILDERS_WAND": {
@@ -693,11 +693,11 @@
       "hasBin": true
     },
     "BLOCK_ZAPPER": {
-      "minPrice": 15000000,
-      "avgPrice": 15000000,
+      "minPrice": 14999000,
+      "avgPrice": 14999666,
       "maxPrice": 15000000,
-      "count": 1,
-      "totalCount": 1,
+      "count": 3,
+      "totalCount": 3,
       "hasBin": true
     },
     "CRYSTAL_CHESTPLATE": {
@@ -741,17 +741,17 @@
       "hasBin": true
     },
     "GHOUL_PET": {
-      "minPrice": 900000,
-      "avgPrice": 1966333,
-      "maxPrice": 2500000,
+      "minPrice": 890000,
+      "avgPrice": 1429667,
+      "maxPrice": 2499000,
       "count": 4,
       "totalCount": 4,
       "hasBin": true
     },
     "HOE_OF_GREATEST_TILLING": {
-      "minPrice": 1999000,
-      "avgPrice": 1999500,
-      "maxPrice": 2000000,
+      "minPrice": 1650000,
+      "avgPrice": 1675000,
+      "maxPrice": 1700000,
       "count": 2,
       "totalCount": 3,
       "hasBin": true
@@ -765,11 +765,11 @@
       "hasBin": true
     },
     "TUBER_STAFF": {
-      "minPrice": 945000,
-      "avgPrice": 956429,
-      "maxPrice": 1000000,
+      "minPrice": 950000,
+      "avgPrice": 1016714,
+      "maxPrice": 1367000,
       "count": 7,
-      "totalCount": 7,
+      "totalCount": 8,
       "hasBin": true
     },
     "ZOMBIE_BOOTS": {
@@ -797,73 +797,73 @@
       "hasBin": true
     },
     "ASPECT_OF_THE_DRAGONS": {
-      "minPrice": 3000000,
-      "avgPrice": 3369000,
+      "minPrice": 2999999,
+      "avgPrice": 3339800,
       "maxPrice": 3999000,
-      "count": 13,
-      "totalCount": 14,
+      "count": 10,
+      "totalCount": 11,
       "hasBin": true
     },
     "RUNAAN_BOW": {
-      "minPrice": 850000,
-      "avgPrice": 1099250,
-      "maxPrice": 1750000,
-      "count": 4,
-      "totalCount": 4,
+      "minPrice": 899000,
+      "avgPrice": 899000,
+      "maxPrice": 899000,
+      "count": 1,
+      "totalCount": 1,
       "hasBin": true
     },
     "GRAPPLING_HOOK": {
       "minPrice": 30000,
       "avgPrice": 30000,
       "maxPrice": 30000,
-      "count": 4,
-      "totalCount": 4,
+      "count": 2,
+      "totalCount": 2,
       "hasBin": true
     },
     "RABBIT_PET": {
-      "minPrice": 399999,
-      "avgPrice": 399999,
-      "maxPrice": 399999,
-      "count": 8,
-      "totalCount": 12,
+      "minPrice": 300000,
+      "avgPrice": 471285,
+      "maxPrice": 999000,
+      "count": 11,
+      "totalCount": 14,
       "hasBin": true
     },
     "REVIVED_HEART": {
-      "minPrice": 1999999,
-      "avgPrice": 2000000,
-      "maxPrice": 2000000,
+      "minPrice": 1850000,
+      "avgPrice": 2011538,
+      "maxPrice": 2300000,
       "count": 13,
       "totalCount": 13,
       "hasBin": true
     },
     "SPOOKY_BOOTS": {
-      "minPrice": 3000000,
-      "avgPrice": 3000000,
-      "maxPrice": 3000000,
+      "minPrice": 1750000,
+      "avgPrice": 1750000,
+      "maxPrice": 1750000,
       "count": 1,
       "totalCount": 1,
       "hasBin": true
     },
     "SPOOKY_CHESTPLATE": {
-      "minPrice": 1899999,
-      "avgPrice": 1899999,
+      "minPrice": 1700000,
+      "avgPrice": 1800000,
       "maxPrice": 1899999,
-      "count": 1,
-      "totalCount": 1,
+      "count": 2,
+      "totalCount": 2,
       "hasBin": true
     },
     "SPOOKY_HELMET": {
-      "minPrice": 1899999,
-      "avgPrice": 1899999,
+      "minPrice": 1700000,
+      "avgPrice": 1800000,
       "maxPrice": 1899999,
-      "count": 1,
-      "totalCount": 1,
+      "count": 2,
+      "totalCount": 2,
       "hasBin": true
     },
     "SPOOKY_LEGGINGS": {
-      "minPrice": 3000000,
-      "avgPrice": 3000000,
-      "maxPrice": 3000000,
+      "minPrice": 1800000,
+      "avgPrice": 1800000,
+      "maxPrice": 1800000,
       "count": 1,
       "totalCount": 1,
       "hasBin": true
@@ -886,10 +886,10 @@
     },
     "END_STONE_SWORD": {
       "minPrice": 180000,
-      "avgPrice": 205556,
+      "avgPrice": 208750,
       "maxPrice": 300000,
-      "count": 9,
-      "totalCount": 10,
+      "count": 8,
+      "totalCount": 8,
       "hasBin": true
     },
     "OLD_DRAGON_CHESTPLATE": {
@@ -901,11 +901,11 @@
       "hasBin": true
     },
     "YOUNG_DRAGON_CHESTPLATE": {
-      "minPrice": 1000000,
+      "minPrice": 999999,
       "avgPrice": 1000000,
       "maxPrice": 1000000,
-      "count": 1,
-      "totalCount": 1,
+      "count": 5,
+      "totalCount": 5,
       "hasBin": true
     },
     "YOUNG_DRAGON_LEGGINGS": {
@@ -917,9 +917,9 @@
       "hasBin": true
     },
     "YOUNG_DRAGON_BOOTS": {
-      "minPrice": 595000,
-      "avgPrice": 595000,
-      "maxPrice": 595000,
+      "minPrice": 400000,
+      "avgPrice": 400000,
+      "maxPrice": 400000,
       "count": 1,
       "totalCount": 1,
       "hasBin": true
@@ -941,8 +941,8 @@
       "hasBin": true
     },
     "REAPER_FALCHION": {
-      "minPrice": 2540000,
-      "avgPrice": 2964286,
+      "minPrice": 2549000,
+      "avgPrice": 2979857,
       "maxPrice": 4000000,
       "count": 7,
       "totalCount": 7,
@@ -957,11 +957,11 @@
       "hasBin": true
     },
     "ELEPHANT_PET": {
-      "minPrice": 17500000,
-      "avgPrice": 23833333,
+      "minPrice": 15000000,
+      "avgPrice": 24500000,
       "maxPrice": 33999999,
-      "count": 3,
-      "totalCount": 3,
+      "count": 2,
+      "totalCount": 2,
       "hasBin": true
     },
     "LION_PET": {
@@ -981,11 +981,11 @@
       "hasBin": true
     },
     "MINECRAFT:ENCHANTED_BOOK": {
-      "minPrice": 180000,
-      "avgPrice": 185000,
-      "maxPrice": 200000,
-      "count": 4,
-      "totalCount": 5,
+      "minPrice": 100000,
+      "avgPrice": 215000,
+      "maxPrice": 450000,
+      "count": 6,
+      "totalCount": 7,
       "hasBin": true
     },
     "UNSTABLE_DRAGON_BOOTS": {
@@ -997,11 +997,11 @@
       "hasBin": true
     },
     "SILVERFISH_PET": {
-      "minPrice": 3000000,
-      "avgPrice": 5000000,
+      "minPrice": 4000000,
+      "avgPrice": 6000000,
       "maxPrice": 8000000,
-      "count": 3,
-      "totalCount": 3,
+      "count": 2,
+      "totalCount": 2,
       "hasBin": true
     },
     "BEHEADED_HORROR": {
@@ -1025,15 +1025,15 @@
       "avgPrice": 2000000,
       "maxPrice": 2000000,
       "count": 1,
-      "totalCount": 1,
+      "totalCount": 2,
       "hasBin": true
     },
     "REVENANT_LEGGINGS": {
-      "minPrice": 650000,
-      "avgPrice": 1512250,
+      "minPrice": 900000,
+      "avgPrice": 1799667,
       "maxPrice": 2799000,
-      "count": 4,
-      "totalCount": 4,
+      "count": 3,
+      "totalCount": 3,
       "hasBin": true
     },
     "MINECRAFT:GOLDEN_AXE": {
@@ -1045,11 +1045,11 @@
       "hasBin": true
     },
     "PERSONAL_COMPACTOR_7000": {
-      "minPrice": 3750000,
-      "avgPrice": 3865600,
-      "maxPrice": 3989000,
-      "count": 5,
-      "totalCount": 5,
+      "minPrice": 3799998,
+      "avgPrice": 3799999,
+      "maxPrice": 3800000,
+      "count": 2,
+      "totalCount": 2,
       "hasBin": true
     },
     "DRAGONFADE_CLOAK": {
@@ -1077,33 +1077,33 @@
       "hasBin": true
     },
     "NEW_YEAR_CAKE": {
-      "minPrice": 950000,
-      "avgPrice": 1395833,
+      "minPrice": 900000,
+      "avgPrice": 1390909,
       "maxPrice": 1500000,
-      "count": 17,
-      "totalCount": 18,
+      "count": 15,
+      "totalCount": 16,
       "hasBin": true
     },
     "PERSONAL_COMPACTOR_4000": {
-      "minPrice": 999000,
-      "avgPrice": 999500,
+      "minPrice": 899000,
+      "avgPrice": 949500,
       "maxPrice": 1000000,
-      "count": 2,
-      "totalCount": 2,
+      "count": 4,
+      "totalCount": 4,
       "hasBin": true
     },
     "SPEED_ARTIFACT": {
-      "minPrice": 3899999,
-      "avgPrice": 4333333,
+      "minPrice": 4439000,
+      "avgPrice": 4513000,
       "maxPrice": 4600000,
       "count": 3,
       "totalCount": 3,
       "hasBin": true
     },
     "ARMOR_OF_MAGMA_LEGGINGS": {
-      "minPrice": 140000,
-      "avgPrice": 140000,
-      "maxPrice": 140000,
+      "minPrice": 150000,
+      "avgPrice": 150000,
+      "maxPrice": 150000,
       "count": 1,
       "totalCount": 2,
       "hasBin": true
@@ -1125,11 +1125,11 @@
       "hasBin": true
     },
     "END_STONE_BOW": {
-      "minPrice": 50000,
-      "avgPrice": 83333,
+      "minPrice": 99999,
+      "avgPrice": 100000,
       "maxPrice": 100000,
       "count": 3,
-      "totalCount": 6,
+      "totalCount": 7,
       "hasBin": true
     },
     "FUNGI_CUTTER_RED": {
@@ -1165,49 +1165,49 @@
       "hasBin": true
     },
     "SKELETON_HORSE_PET": {
-      "minPrice": 2999000,
-      "avgPrice": 3622250,
+      "minPrice": 3000000,
+      "avgPrice": 3829999,
       "maxPrice": 4990000,
-      "count": 4,
-      "totalCount": 4,
+      "count": 3,
+      "totalCount": 3,
       "hasBin": true
     },
     "CANDY_ARTIFACT": {
       "minPrice": 1975000,
-      "avgPrice": 2550000,
+      "avgPrice": 2687500,
       "maxPrice": 4000000,
-      "count": 5,
-      "totalCount": 5,
+      "count": 4,
+      "totalCount": 4,
       "hasBin": true
     },
     "BAT_PERSON_HELMET": {
       "minPrice": 2000000,
       "avgPrice": 2000000,
       "maxPrice": 2000000,
-      "count": 3,
-      "totalCount": 3,
+      "count": 2,
+      "totalCount": 2,
       "hasBin": true
     },
     "BAT_PERSON_LEGGINGS": {
       "minPrice": 2000000,
       "avgPrice": 2000000,
       "maxPrice": 2000000,
-      "count": 2,
-      "totalCount": 2,
+      "count": 1,
+      "totalCount": 1,
       "hasBin": true
     },
     "BAT_PERSON_BOOTS": {
       "minPrice": 2000000,
       "avgPrice": 2000000,
       "maxPrice": 2000000,
-      "count": 2,
-      "totalCount": 2,
+      "count": 1,
+      "totalCount": 1,
       "hasBin": true
     },
     "BASKET_OF_SEEDS": {
-      "minPrice": 1738999,
-      "avgPrice": 1742999,
-      "maxPrice": 1749999,
+      "minPrice": 1748000,
+      "avgPrice": 1799333,
+      "maxPrice": 1900000,
       "count": 3,
       "totalCount": 3,
       "hasBin": true
@@ -1221,9 +1221,9 @@
       "hasBin": true
     },
     "PERSONAL_COMPACTOR_5000": {
-      "minPrice": 1300000,
-      "avgPrice": 1300000,
-      "maxPrice": 1300000,
+      "minPrice": 2000000,
+      "avgPrice": 2000000,
+      "maxPrice": 2000000,
       "count": 1,
       "totalCount": 1,
       "hasBin": true
@@ -1245,11 +1245,11 @@
       "hasBin": true
     },
     "EMERALD_RING": {
-      "minPrice": 225000,
-      "avgPrice": 237500,
+      "minPrice": 210000,
+      "avgPrice": 228333,
       "maxPrice": 250000,
-      "count": 2,
-      "totalCount": 2,
+      "count": 3,
+      "totalCount": 3,
       "hasBin": true
     },
     "SPOOKY_DISC": {
@@ -1269,11 +1269,11 @@
       "hasBin": true
     },
     "WISE_DRAGON_BOOTS": {
-      "minPrice": 1490000,
-      "avgPrice": 1490000,
+      "minPrice": 1450000,
+      "avgPrice": 1470000,
       "maxPrice": 1490000,
-      "count": 1,
-      "totalCount": 1,
+      "count": 2,
+      "totalCount": 2,
       "hasBin": true
     },
     "BAT_PERSON_RING": {
@@ -1294,10 +1294,10 @@
     },
     "BLACK_CAT_PET": {
       "minPrice": 39999000,
-      "avgPrice": 45499500,
-      "maxPrice": 49999999,
-      "count": 5,
-      "totalCount": 5,
+      "avgPrice": 77499750,
+      "maxPrice": 126000000,
+      "count": 4,
+      "totalCount": 4,
       "hasBin": true
     },
     "HOLOGRAM_TEXT": {
@@ -1309,9 +1309,9 @@
       "hasBin": true
     },
     "HARVESTER_BLUEPRINT": {
-      "minPrice": 1999999,
-      "avgPrice": 1999999,
-      "maxPrice": 1999999,
+      "minPrice": 4999999,
+      "avgPrice": 4999999,
+      "maxPrice": 4999999,
       "count": 1,
       "totalCount": 1,
       "hasBin": true
@@ -1325,9 +1325,9 @@
       "hasBin": true
     },
     "FIRE_DEVOURER": {
-      "minPrice": 19998000,
-      "avgPrice": 19998500,
-      "maxPrice": 19999000,
+      "minPrice": 18999999,
+      "avgPrice": 19499000,
+      "maxPrice": 19998000,
       "count": 2,
       "totalCount": 2,
       "hasBin": true
@@ -1357,11 +1357,11 @@
       "hasBin": true
     },
     "REVENANT_CHESTPLATE": {
-      "minPrice": 1499999,
-      "avgPrice": 2874750,
-      "maxPrice": 5000000,
-      "count": 4,
-      "totalCount": 4,
+      "minPrice": 2000000,
+      "avgPrice": 2499500,
+      "maxPrice": 2999000,
+      "count": 2,
+      "totalCount": 2,
       "hasBin": true
     },
     "MELON_DICER_2": {
@@ -1397,19 +1397,19 @@
       "hasBin": true
     },
     "STRONG_DRAGON_HELMET": {
-      "minPrice": 799000,
-      "avgPrice": 799000,
-      "maxPrice": 799000,
+      "minPrice": 750000,
+      "avgPrice": 750000,
+      "maxPrice": 750000,
       "count": 1,
       "totalCount": 1,
       "hasBin": true
     },
     "RED_CLAW_RING": {
-      "minPrice": 4200000,
-      "avgPrice": 4200000,
-      "maxPrice": 4200000,
-      "count": 1,
-      "totalCount": 1,
+      "minPrice": 4000000,
+      "avgPrice": 4000000,
+      "maxPrice": 4000000,
+      "count": 3,
+      "totalCount": 3,
       "hasBin": true
     },
     "STRONG_DRAGON_LEGGINGS": {
@@ -1421,11 +1421,11 @@
       "hasBin": true
     },
     "REAPER_MASK": {
-      "minPrice": 19999000,
-      "avgPrice": 19999500,
+      "minPrice": 17000000,
+      "avgPrice": 18999667,
       "maxPrice": 20000000,
-      "count": 2,
-      "totalCount": 2,
+      "count": 3,
+      "totalCount": 3,
       "hasBin": true
     },
     "REAPER_CHESTPLATE": {
@@ -1453,9 +1453,9 @@
       "hasBin": true
     },
     "PERMAFROST_HELMET": {
-      "minPrice": 33499999,
-      "avgPrice": 33499999,
-      "maxPrice": 33499999,
+      "minPrice": 30000000,
+      "avgPrice": 30000000,
+      "maxPrice": 30000000,
       "count": 1,
       "totalCount": 1,
       "hasBin": true
@@ -1477,11 +1477,11 @@
       "hasBin": true
     },
     "PIGGY_BANK": {
-      "minPrice": 245000,
-      "avgPrice": 290818,
+      "minPrice": 249000,
+      "avgPrice": 300278,
       "maxPrice": 350000,
-      "count": 22,
-      "totalCount": 22,
+      "count": 18,
+      "totalCount": 18,
       "hasBin": true
     },
     "TALISMAN_OF_COINS": {
@@ -1501,27 +1501,27 @@
       "hasBin": true
     },
     "MASTIFF_BOOTS": {
-      "minPrice": 1400000,
-      "avgPrice": 1647800,
+      "minPrice": 1300000,
+      "avgPrice": 1609800,
       "maxPrice": 2349999,
       "count": 5,
       "totalCount": 5,
       "hasBin": true
     },
     "MASTIFF_CHESTPLATE": {
-      "minPrice": 1600000,
-      "avgPrice": 1962714,
+      "minPrice": 1400000,
+      "avgPrice": 1892375,
       "maxPrice": 2349999,
-      "count": 7,
-      "totalCount": 7,
+      "count": 8,
+      "totalCount": 8,
       "hasBin": true
     },
     "MASTIFF_LEGGINGS": {
-      "minPrice": 1600000,
-      "avgPrice": 1897800,
+      "minPrice": 1300000,
+      "avgPrice": 1798166,
       "maxPrice": 2349999,
-      "count": 5,
-      "totalCount": 5,
+      "count": 6,
+      "totalCount": 6,
       "hasBin": true
     },
     "OLD_DRAGON_BOOTS": {
@@ -1533,9 +1533,9 @@
       "hasBin": true
     },
     "RANCHER_BOOTS": {
-      "minPrice": 5000000,
-      "avgPrice": 5308000,
-      "maxPrice": 5550000,
+      "minPrice": 4999000,
+      "avgPrice": 5197800,
+      "maxPrice": 5499999,
       "count": 5,
       "totalCount": 5,
       "hasBin": true
@@ -1549,11 +1549,11 @@
       "hasBin": true
     },
     "PANDA_PET": {
-      "minPrice": 200000,
-      "avgPrice": 2050000,
+      "minPrice": 550000,
+      "avgPrice": 2033333,
       "maxPrice": 3000000,
-      "count": 3,
-      "totalCount": 3,
+      "count": 6,
+      "totalCount": 6,
       "hasBin": true
     },
     "TELEPORT_PAD": {
@@ -1568,8 +1568,8 @@
       "minPrice": 999000,
       "avgPrice": 999000,
       "maxPrice": 999000,
-      "count": 2,
-      "totalCount": 2,
+      "count": 3,
+      "totalCount": 3,
       "hasBin": true
     },
     "SHINY_ORB": {
@@ -1597,11 +1597,11 @@
       "hasBin": true
     },
     "NIGHT_VISION_CHARM": {
-      "minPrice": 49000,
-      "avgPrice": 49500,
-      "maxPrice": 50000,
-      "count": 4,
-      "totalCount": 4,
+      "minPrice": 50000,
+      "avgPrice": 141667,
+      "maxPrice": 150000,
+      "count": 12,
+      "totalCount": 12,
       "hasBin": true
     },
     "PERSONAL_DELETOR_7000": {
@@ -1621,11 +1621,11 @@
       "hasBin": true
     },
     "WISE_DRAGON_CHESTPLATE": {
-      "minPrice": 1300000,
-      "avgPrice": 1650000,
+      "minPrice": 2000000,
+      "avgPrice": 2000000,
       "maxPrice": 2000000,
-      "count": 2,
-      "totalCount": 2,
+      "count": 1,
+      "totalCount": 1,
       "hasBin": true
     },
     "EASTER_BUNNY_RABBIT_PET_SKIN": {
@@ -1670,10 +1670,10 @@
     },
     "TREECAPITATOR": {
       "minPrice": 1500000,
-      "avgPrice": 1650000,
+      "avgPrice": 1699999,
       "maxPrice": 1999999,
-      "count": 4,
-      "totalCount": 4,
+      "count": 3,
+      "totalCount": 3,
       "hasBin": true
     },
     "MINECRAFT:IRON_SWORD": {
@@ -1685,41 +1685,41 @@
       "hasBin": false
     },
     "VOID_SWORD": {
-      "minPrice": 500000,
-      "avgPrice": 500000,
-      "maxPrice": 500000,
+      "minPrice": 666000,
+      "avgPrice": 666000,
+      "maxPrice": 666000,
+      "count": 1,
+      "totalCount": 2,
+      "hasBin": true
+    },
+    "FROZEN_SCYTHE": {
+      "minPrice": 4450000,
+      "avgPrice": 4631600,
+      "maxPrice": 5000000,
+      "count": 5,
+      "totalCount": 5,
+      "hasBin": true
+    },
+    "MASTIFF_CROWN": {
+      "minPrice": 1300000,
+      "avgPrice": 1798167,
+      "maxPrice": 2349999,
+      "count": 6,
+      "totalCount": 6,
+      "hasBin": true
+    },
+    "GROWTH_LEGGINGS": {
+      "minPrice": 365000,
+      "avgPrice": 365000,
+      "maxPrice": 365000,
       "count": 1,
       "totalCount": 1,
       "hasBin": true
     },
-    "FROZEN_SCYTHE": {
-      "minPrice": 4589000,
-      "avgPrice": 4697000,
-      "maxPrice": 5000000,
-      "count": 4,
-      "totalCount": 4,
-      "hasBin": true
-    },
-    "MASTIFF_CROWN": {
-      "minPrice": 1600000,
-      "avgPrice": 1839571,
-      "maxPrice": 2349999,
-      "count": 7,
-      "totalCount": 7,
-      "hasBin": true
-    },
-    "GROWTH_LEGGINGS": {
-      "minPrice": 330000,
-      "avgPrice": 347500,
-      "maxPrice": 365000,
-      "count": 2,
-      "totalCount": 2,
-      "hasBin": true
-    },
     "CANDY_RELIC": {
-      "minPrice": 26999999,
-      "avgPrice": 26999999,
-      "maxPrice": 26999999,
+      "minPrice": 23454000,
+      "avgPrice": 23454000,
+      "maxPrice": 23454000,
       "count": 1,
       "totalCount": 1,
       "hasBin": true
@@ -1765,11 +1765,11 @@
       "hasBin": true
     },
     "SHAMAN_SWORD": {
-      "minPrice": 1400000,
-      "avgPrice": 1600000,
-      "maxPrice": 1800000,
-      "count": 2,
-      "totalCount": 2,
+      "minPrice": 850000,
+      "avgPrice": 850000,
+      "maxPrice": 850000,
+      "count": 1,
+      "totalCount": 1,
       "hasBin": true
     },
     "REAPER_LEGGINGS": {
@@ -1781,11 +1781,11 @@
       "hasBin": true
     },
     "SCYTHE_BLADE": {
-      "minPrice": 49999000,
-      "avgPrice": 49999000,
-      "maxPrice": 49999000,
-      "count": 1,
-      "totalCount": 1,
+      "minPrice": 44999000,
+      "avgPrice": 44999500,
+      "maxPrice": 45000000,
+      "count": 2,
+      "totalCount": 2,
       "hasBin": true
     },
     "GIRAFFE_PET": {
@@ -1797,25 +1797,25 @@
       "hasBin": true
     },
     "INTIMIDATION_ARTIFACT": {
-      "minPrice": 4275000,
-      "avgPrice": 4337500,
+      "minPrice": 4300000,
+      "avgPrice": 4358333,
       "maxPrice": 4400000,
-      "count": 4,
-      "totalCount": 4,
+      "count": 3,
+      "totalCount": 3,
       "hasBin": true
     },
     "BAT_ARTIFACT": {
-      "minPrice": 5850000,
-      "avgPrice": 5913662,
+      "minPrice": 5498000,
+      "avgPrice": 5666000,
       "maxPrice": 6000000,
       "count": 3,
       "totalCount": 3,
       "hasBin": true
     },
     "BAT_PERSON_ARTIFACT": {
-      "minPrice": 29999000,
-      "avgPrice": 29999000,
-      "maxPrice": 29999000,
+      "minPrice": 32449000,
+      "avgPrice": 32449000,
+      "maxPrice": 32449000,
       "count": 1,
       "totalCount": 1,
       "hasBin": true
@@ -1845,9 +1845,9 @@
       "hasBin": true
     },
     "FARMIONAIRE_ARTIFACT": {
-      "minPrice": 6000000,
-      "avgPrice": 6000000,
-      "maxPrice": 6000000,
+      "minPrice": 6767000,
+      "avgPrice": 6767000,
+      "maxPrice": 6767000,
       "count": 1,
       "totalCount": 1,
       "hasBin": true
@@ -1877,11 +1877,11 @@
       "hasBin": true
     },
     "BLOOD_GOD_CREST": {
-      "minPrice": 1700000,
-      "avgPrice": 2105333,
-      "maxPrice": 2999000,
-      "count": 10,
-      "totalCount": 10,
+      "minPrice": 1600000,
+      "avgPrice": 1775000,
+      "maxPrice": 1850000,
+      "count": 7,
+      "totalCount": 7,
       "hasBin": true
     },
     "SKYCANVAS_ITEM": {
@@ -1901,9 +1901,9 @@
       "hasBin": true
     },
     "MELON_DICER_3": {
-      "minPrice": 10800000,
-      "avgPrice": 11433000,
-      "maxPrice": 12499000,
+      "minPrice": 9999000,
+      "avgPrice": 10599667,
+      "maxPrice": 11000000,
       "count": 3,
       "totalCount": 3,
       "hasBin": true
@@ -1957,8 +1957,8 @@
       "hasBin": true
     },
     "PET_AUGMENT_COMBAT_EXP_BOOST_40": {
-      "minPrice": 3999000,
-      "avgPrice": 3999667,
+      "minPrice": 3998000,
+      "avgPrice": 3999333,
       "maxPrice": 4000000,
       "count": 3,
       "totalCount": 3,
@@ -1973,11 +1973,11 @@
       "hasBin": true
     },
     "FROZEN_BLAZE_LEGGINGS": {
-      "minPrice": 5299999,
-      "avgPrice": 5299999,
-      "maxPrice": 5299999,
-      "count": 1,
-      "totalCount": 1,
+      "minPrice": 4500000,
+      "avgPrice": 4500000,
+      "maxPrice": 4500000,
+      "count": 2,
+      "totalCount": 2,
       "hasBin": true
     },
     "FROZEN_BLAZE_CHESTPLATE": {
@@ -2094,10 +2094,10 @@
     },
     "FARMER_BOOTS": {
       "minPrice": 424000,
-      "avgPrice": 462000,
-      "maxPrice": 500000,
-      "count": 2,
-      "totalCount": 2,
+      "avgPrice": 424000,
+      "maxPrice": 424000,
+      "count": 1,
+      "totalCount": 3,
       "hasBin": true
     },
     "PIGMAN_SWORD": {
@@ -2110,10 +2110,10 @@
     },
     "SUPERIOR_DRAGON_CHESTPLATE": {
       "minPrice": 16100000,
-      "avgPrice": 16100000,
-      "maxPrice": 16100000,
-      "count": 1,
-      "totalCount": 1,
+      "avgPrice": 20550000,
+      "maxPrice": 25000000,
+      "count": 2,
+      "totalCount": 2,
       "hasBin": true
     },
     "SUPERIOR_DRAGON_LEGGINGS": {
@@ -2125,9 +2125,9 @@
       "hasBin": true
     },
     "CHEAP_TUXEDO_BOOTS": {
-      "minPrice": 1000000,
-      "avgPrice": 1000000,
-      "maxPrice": 1000000,
+      "minPrice": 700000,
+      "avgPrice": 700000,
+      "maxPrice": 700000,
       "count": 1,
       "totalCount": 1,
       "hasBin": true
@@ -2149,19 +2149,19 @@
       "hasBin": true
     },
     "WOLF_PET": {
-      "minPrice": 490000,
-      "avgPrice": 520000,
+      "minPrice": 400000,
+      "avgPrice": 497500,
       "maxPrice": 600000,
       "count": 5,
       "totalCount": 5,
       "hasBin": true
     },
     "WISE_DRAGON_HELMET": {
-      "minPrice": 1500000,
-      "avgPrice": 1500000,
-      "maxPrice": 1500000,
-      "count": 1,
-      "totalCount": 1,
+      "minPrice": 1700000,
+      "avgPrice": 1700000,
+      "maxPrice": 1700000,
+      "count": 2,
+      "totalCount": 2,
       "hasBin": true
     },
     "FARM_ARMOR_HELMET": {
@@ -2189,19 +2189,19 @@
       "hasBin": true
     },
     "WOLF_RING": {
-      "minPrice": 5000000,
-      "avgPrice": 5000000,
-      "maxPrice": 5000000,
+      "minPrice": 5998000,
+      "avgPrice": 5998000,
+      "maxPrice": 5998000,
       "count": 1,
       "totalCount": 1,
       "hasBin": true
     },
     "SKELETON_PET": {
-      "minPrice": 4999999,
-      "avgPrice": 4999999,
-      "maxPrice": 4999999,
-      "count": 1,
-      "totalCount": 1,
+      "minPrice": 400000,
+      "avgPrice": 400000,
+      "maxPrice": 400000,
+      "count": 9,
+      "totalCount": 9,
       "hasBin": true
     },
     "SPEED_TALISMAN": {
@@ -2253,33 +2253,33 @@
       "hasBin": true
     },
     "UNSTABLE_DRAGON_CHESTPLATE": {
-      "minPrice": 1400000,
+      "minPrice": 1399999,
       "avgPrice": 1400000,
       "maxPrice": 1400000,
-      "count": 1,
-      "totalCount": 1,
+      "count": 2,
+      "totalCount": 2,
       "hasBin": true
     },
     "STRONG_DRAGON_CHESTPLATE": {
-      "minPrice": 1100000,
-      "avgPrice": 1266667,
-      "maxPrice": 1500000,
+      "minPrice": 1000000,
+      "avgPrice": 1100000,
+      "maxPrice": 1200000,
       "count": 3,
       "totalCount": 3,
       "hasBin": true
     },
     "STRONG_DRAGON_BOOTS": {
-      "minPrice": 800000,
-      "avgPrice": 1150000,
-      "maxPrice": 1500000,
-      "count": 2,
-      "totalCount": 2,
+      "minPrice": 725999,
+      "avgPrice": 725999,
+      "maxPrice": 725999,
+      "count": 1,
+      "totalCount": 1,
       "hasBin": true
     },
     "MINION_BACKPACK_UPGRADE_KIT": {
-      "minPrice": 5999000,
-      "avgPrice": 5999000,
-      "maxPrice": 5999000,
+      "minPrice": 4999000,
+      "avgPrice": 4999000,
+      "maxPrice": 4999000,
       "count": 1,
       "totalCount": 1,
       "hasBin": true
@@ -2310,9 +2310,9 @@
     },
     "ZOMBIE_CHESTPLATE": {
       "minPrice": 790000,
-      "avgPrice": 797500,
+      "avgPrice": 796667,
       "maxPrice": 800000,
-      "count": 4,
+      "count": 3,
       "totalCount": 4,
       "hasBin": true
     },
@@ -2344,8 +2344,8 @@
       "minPrice": 365000,
       "avgPrice": 365000,
       "maxPrice": 365000,
-      "count": 2,
-      "totalCount": 3,
+      "count": 1,
+      "totalCount": 2,
       "hasBin": true
     },
     "GROWTH_BOOTS": {
@@ -2389,11 +2389,11 @@
       "hasBin": true
     },
     "PUMPKIN_DICER": {
-      "minPrice": 1500000,
-      "avgPrice": 1662000,
+      "minPrice": 1499999,
+      "avgPrice": 1637500,
       "maxPrice": 1899999,
-      "count": 5,
-      "totalCount": 5,
+      "count": 4,
+      "totalCount": 4,
       "hasBin": true
     },
     "RED_CLAW_TALISMAN": {
@@ -2405,11 +2405,11 @@
       "hasBin": true
     },
     "POOCH_SWORD": {
-      "minPrice": 15000000,
-      "avgPrice": 15000000,
+      "minPrice": 13999000,
+      "avgPrice": 14499500,
       "maxPrice": 15000000,
-      "count": 4,
-      "totalCount": 4,
+      "count": 5,
+      "totalCount": 5,
       "hasBin": true
     },
     "FARM_ARMOR_CHESTPLATE": {
@@ -2437,19 +2437,19 @@
       "hasBin": true
     },
     "ETHEREAL_SCYTHE": {
-      "minPrice": 57000000,
-      "avgPrice": 60000000,
+      "minPrice": 63000000,
+      "avgPrice": 63000000,
       "maxPrice": 63000000,
-      "count": 2,
-      "totalCount": 2,
+      "count": 1,
+      "totalCount": 1,
       "hasBin": true
     },
     "STONK_PICKAXE": {
       "minPrice": 1489999,
-      "avgPrice": 1496665,
-      "maxPrice": 1499998,
-      "count": 3,
-      "totalCount": 4,
+      "avgPrice": 1489999,
+      "maxPrice": 1489999,
+      "count": 1,
+      "totalCount": 2,
       "hasBin": true
     },
     "FEATHER_RING": {
@@ -2509,11 +2509,11 @@
       "hasBin": true
     },
     "PROTECTOR_DRAGON_CHESTPLATE": {
-      "minPrice": 950000,
-      "avgPrice": 975000,
+      "minPrice": 900000,
+      "avgPrice": 950000,
       "maxPrice": 1000000,
-      "count": 2,
-      "totalCount": 2,
+      "count": 3,
+      "totalCount": 3,
       "hasBin": true
     },
     "HOE_OF_GREATER_TILLING": {
@@ -2542,10 +2542,10 @@
     },
     "ENDERMITE_PET": {
       "minPrice": 400000,
-      "avgPrice": 488235,
-      "maxPrice": 500000,
-      "count": 17,
-      "totalCount": 19,
+      "avgPrice": 400000,
+      "maxPrice": 400000,
+      "count": 2,
+      "totalCount": 4,
       "hasBin": true
     },
     "WAND_OF_ATONEMENT": {
@@ -2677,11 +2677,11 @@
       "hasBin": true
     },
     "INTIMIDATION_TALISMAN": {
-      "minPrice": 150000,
-      "avgPrice": 175000,
+      "minPrice": 200000,
+      "avgPrice": 200000,
       "maxPrice": 200000,
-      "count": 2,
-      "totalCount": 2,
+      "count": 1,
+      "totalCount": 1,
       "hasBin": true
     },
     "CARROT_HARVESTER_3": {
@@ -2701,9 +2701,9 @@
       "hasBin": true
     },
     "WAND_OF_HEALING": {
-      "minPrice": 85000,
-      "avgPrice": 92000,
-      "maxPrice": 99000,
+      "minPrice": 84999,
+      "avgPrice": 85000,
+      "maxPrice": 85000,
       "count": 2,
       "totalCount": 2,
       "hasBin": true
@@ -2773,9 +2773,9 @@
       "hasBin": true
     },
     "RAIDER_AXE": {
-      "minPrice": 329999,
-      "avgPrice": 329999,
-      "maxPrice": 329999,
+      "minPrice": 600000,
+      "avgPrice": 600000,
+      "maxPrice": 600000,
       "count": 1,
       "totalCount": 1,
       "hasBin": true
@@ -2797,11 +2797,11 @@
       "hasBin": true
     },
     "NIGHTFREEZER": {
-      "minPrice": 12500000,
-      "avgPrice": 13472000,
+      "minPrice": 12489000,
+      "avgPrice": 13145833,
       "maxPrice": 13999999,
-      "count": 4,
-      "totalCount": 5,
+      "count": 6,
+      "totalCount": 7,
       "hasBin": true
     },
     "MINECRAFT:STONE_PICKAXE": {
@@ -2869,19 +2869,19 @@
       "hasBin": true
     },
     "ULTIMATE_BEETROOT_CANDY_UPGRADE": {
-      "minPrice": 12500000,
-      "avgPrice": 12500000,
-      "maxPrice": 12500000,
+      "minPrice": 13000000,
+      "avgPrice": 13000000,
+      "maxPrice": 13000000,
       "count": 1,
       "totalCount": 1,
       "hasBin": true
     },
     "GOLDEN_TREAT": {
-      "minPrice": 2999999,
+      "minPrice": 3000000,
       "avgPrice": 3000000,
       "maxPrice": 3000000,
-      "count": 2,
-      "totalCount": 2,
+      "count": 1,
+      "totalCount": 1,
       "hasBin": true
     },
     "SUGAR_CANE_HARVESTER": {
@@ -2920,16 +2920,16 @@
       "minPrice": 2000000,
       "avgPrice": 2000000,
       "maxPrice": 2000000,
-      "count": 2,
-      "totalCount": 2,
+      "count": 1,
+      "totalCount": 1,
       "hasBin": true
     },
     "BLAZE_PET": {
-      "minPrice": 9999000,
-      "avgPrice": 11665667,
+      "minPrice": 8000000,
+      "avgPrice": 10249500,
       "maxPrice": 14999000,
-      "count": 3,
-      "totalCount": 3,
+      "count": 4,
+      "totalCount": 4,
       "hasBin": true
     },
     "RADIANT_POWER_ORB": {
@@ -2981,11 +2981,11 @@
       "hasBin": true
     },
     "FARMER_ORB": {
-      "minPrice": 220000,
-      "avgPrice": 260000,
+      "minPrice": 300000,
+      "avgPrice": 300000,
       "maxPrice": 300000,
-      "count": 2,
-      "totalCount": 2,
+      "count": 1,
+      "totalCount": 1,
       "hasBin": true
     },
     "END_STONE_ROSE": {
@@ -3053,9 +3053,9 @@
       "hasBin": true
     },
     "DOLORES_BOUQUET": {
-      "minPrice": 45000000,
-      "avgPrice": 45000000,
-      "maxPrice": 45000000,
+      "minPrice": 50000000,
+      "avgPrice": 50000000,
+      "maxPrice": 50000000,
       "count": 1,
       "totalCount": 1,
       "hasBin": true
@@ -3289,7 +3289,7 @@
       "avgPrice": 15000000,
       "maxPrice": 15000000,
       "count": 2,
-      "totalCount": 3,
+      "totalCount": 2,
       "hasBin": true
     },
     "HURRICANE_BOW": {
@@ -3405,9 +3405,9 @@
       "hasBin": true
     },
     "BEETROOT_HARVESTER": {
-      "minPrice": 2100000,
-      "avgPrice": 2100000,
-      "maxPrice": 2100000,
+      "minPrice": 3000000,
+      "avgPrice": 3000000,
+      "maxPrice": 3000000,
       "count": 1,
       "totalCount": 1,
       "hasBin": true
@@ -3494,10 +3494,10 @@
     },
     "CARROT_HARVESTER": {
       "minPrice": 2600000,
-      "avgPrice": 3100000,
-      "maxPrice": 3599999,
-      "count": 2,
-      "totalCount": 2,
+      "avgPrice": 2600000,
+      "maxPrice": 2600000,
+      "count": 1,
+      "totalCount": 1,
       "hasBin": true
     },
     "MINECRAFT:IRON_PICKAXE": {
@@ -3561,7 +3561,7 @@
       "avgPrice": 1000,
       "maxPrice": 1000,
       "count": 1,
-      "totalCount": 1,
+      "totalCount": 2,
       "hasBin": true
     },
     "MINECRAFT:IRON_CHESTPLATE": {
