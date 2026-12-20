@@ -539,6 +539,28 @@
     "statusFlag": "OBTAINABLE"
   },
   {
+    "id": "INTIMIDATION_ARTIFACT",
+    "name": "Intimidation Artifact",
+    "rarity": "RARE",
+    "description": "Level 25 monsters will no longer target you.",
+    "source": "Terrik",
+    "imageFileName": "Intimidation_Artifact.png",
+    "spriteUrl": "https://craftersmc.wiki.gg/images/Intimidation_Artifact.png",
+    "isObtainable": true,
+    "statusFlag": "OBTAINABLE"
+  },
+  {
+    "id": "INTIMIDATION_RING",
+    "name": "Intimidation Ring",
+    "rarity": "UNCOMMON",
+    "description": "Level 5 monsters will no longer target you.",
+    "source": "Terrik",
+    "imageFileName": "Intimidation_Ring.png",
+    "spriteUrl": "https://craftersmc.wiki.gg/images/Intimidation_Ring.png",
+    "isObtainable": true,
+    "statusFlag": "OBTAINABLE"
+  },
+  {
     "id": "INTIMIDATION_TALISMAN",
     "name": "Intimidation Talisman",
     "rarity": "COMMON",
