@@ -625,5 +625,42 @@
         "count": 128
       }
     ]
+  },
+  "PERSONAL_DELETOR_4000": {
+    "targetId": "PERSONAL_DELETOR_4000",
+    "targetName": "Personal Deletor 4000",
+    "ingredients": [
+      {
+        "itemId": "enchanted_iron_ingot",
+        "name": "Enchanted Iron Ingot",
+        "count": 112
+      },
+      {
+        "itemId": "enchanted_lava_bucket",
+        "name": "Enchanted Lava Bucket",
+        "count": 1
+      },
+      {
+        "itemId": "enchanted_redstone_block",
+        "name": "Enchanted Redstone Block",
+        "count": 1
+      }
+    ]
+  },
+  "PERSONAL_DELETOR_5000": {
+    "targetId": "PERSONAL_DELETOR_5000",
+    "targetName": "Personal Deletor 5000",
+    "ingredients": [
+      {
+        "itemId": "enchanted_iron_ingot",
+        "name": "Enchanted Iron Ingot",
+        "count": 224
+      },
+      {
+        "itemId": "personal_deletor_4000",
+        "name": "Personal Deletor 4000",
+        "count": 1
+      }
+    ]
   }
 }
