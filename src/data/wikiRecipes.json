@@ -662,5 +662,37 @@
         "count": 1
       }
     ]
+  },
+  "PERSONAL_DELETOR_6000": {
+    "targetId": "PERSONAL_DELETOR_6000",
+    "targetName": "Personal Deletor 6000",
+    "ingredients": [
+      {
+        "itemId": "enchanted_iron_ingot",
+        "name": "Enchanted Iron Ingot",
+        "count": 448
+      },
+      {
+        "itemId": "personal_deletor_5000",
+        "name": "Personal Deletor 5000",
+        "count": 1
+      }
+    ]
+  },
+  "PERSONAL_DELETOR_7000": {
+    "targetId": "PERSONAL_DELETOR_7000",
+    "targetName": "Personal Deletor 7000",
+    "ingredients": [
+      {
+        "itemId": "enchanted_iron_block",
+        "name": "Enchanted Iron Block",
+        "count": 7
+      },
+      {
+        "itemId": "personal_deletor_6000",
+        "name": "Personal Deletor 6000",
+        "count": 1
+      }
+    ]
   }
 }
